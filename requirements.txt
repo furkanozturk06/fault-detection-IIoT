@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+scikit-learn
+imbalanced-learn
+tensorflow
+shap
+ipython
+jupyter
+# Optional: only needed for the CNN-LSTM architecture diagram (plot_model).
+# Also requires the Graphviz system binary: https://graphviz.org/download/
+pydot
